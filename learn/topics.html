@@ -1,0 +1,646 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="">
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="style.css">
+
+   <style>
+      body {
+        margin: 0%;
+        padding: 0%;
+        box-sizing: border-box;
+            font-family: "Baloo 2", sans-serif;
+      }
+       #sidebar{
+         background-color:rgba(187, 216, 255, 0.224); 
+        width: fit-content;
+        position: fixed;
+        overflow: auto;
+      }
+
+      #sidebar ul {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+
+    padding-left:0px ;
+    
+      }
+       #sidebar ul li:hover{
+        background-color: rgb(232, 239, 246);
+        transition: all 100ms ease;
+
+      }
+      #sidebar ul li {
+        list-style-type: none; 
+        padding-top: 1px;
+        display: flex;
+        flex-direction: column;
+        padding-bottom: 1px;
+           padding-left:20px ;
+      }
+     #sidebar ul li a {
+           font-family: "Baloo 2", sans-serif;
+        gap: 10px;
+        text-decoration: none;
+        color: black;
+      }
+
+        #sidebar ul li span , .tag{
+        color: rgb(182, 121, 121);
+      }
+      .layout {
+        display: grid;
+        grid-template-columns: 260px 1fr; /* fixed sidebar + flexible main */
+        min-height: 100vh;
+      }
+
+      #sidebar {
+        position: sticky;
+        top: 0;
+        height: 100vh; /* pin it to the full viewport height */
+        overflow-y: auto; /* scroll internally if content is taller than screen */
+      }
+.nav-group-title{
+    padding: 10px 33px ;
+    letter-spacing: 3px;
+    font-family: "Oswald", sans-serif;
+}
+  
+
+
+.brand  {
+    padding-left: 20%;
+    padding-top: 10%;
+     font-family: "Baloo 2", sans-serif;
+     padding-left: 35px;
+     letter-spacing: 5px;
+
+}
+.content{
+      background: rgba(106, 110, 115, 0.068);
+}
+
+pre{
+    background: #c7aaaa5a;
+    width: 65%;
+    height: 25vh;
+    border-radius: 20px;
+padding-left: 20px;
+padding-top: 10px;
+
+}
+.content h1 , h2{
+      padding: 10px 33px ;
+    letter-spacing: 3px;
+    font-family: "Oswald", sans-serif;
+    position: relative;
+}
+main{
+    padding-top: 60px;
+    padding-left: 5%;
+    padding-right: 25%;
+}
+.num{
+    font-size: 20px;
+    margin-top: 17px;
+    padding-right: 10px;
+       color: rgb(182, 121, 121);
+
+}
+
+    </style>
+  </head>
+<body>
+    
+<nav class="nav">
+          <div class="logo"><img src="/LEARN-removebg-preview.png" alt="" width="200px"> </div>
+<ul class="nav-items">
+ <li   class="nav-links"><a href="/index.html">home</a></li> 
+<li   class="nav-links"><a href="/topics.html">topics</a></li>
+<li   class="nav-links"><a href="/about.html">about</a></li>
+</ul>
+    </nav>
+    <section>
+      <div class="layout">
+        <div id="sidebar">
+          <div class="brand">
+            <div class="tag" style="padding-top: 30px; padding-left: 0px;">Field Notes</div>
+            <h1> TOPICS</h1>
+          </div>
+
+          <div class="nav-group-title">JS Fundamentals</div>
+          <ul>
+            <li>
+              <a href="#t1"><span class="num">01</span> Variables</a>
+            </li>
+            <li>
+              <a href="#t2"><span class="num">02</span> Constants</a>
+            </li>
+            <li>
+              <a href="#t3"><span class="num">03</span> Loops</a>
+            </li>
+            <li>
+              <a href="#t4"><span class="num">04</span> Objects</a>
+            </li>
+            <li>
+              <a href="#t5"><span class="num">05</span> JSON</a>
+            </li>
+            <li>
+              <a href="#t7"><span class="num">07</span> Arrays</a>
+            </li>
+            <li>
+              <a href="#t8"><span class="num">08</span> Array methods</a>
+            </li>
+            <li>
+              <a href="#t9"><span class="num">09</span> map &amp; filter</a>
+            </li>
+            <li>
+              <a href="#t13"><span class="num">13</span> Hoisting</a>
+            </li>
+          </ul>
+
+          <div class="nav-group-title">Async &amp; APIs</div>
+          <ul>
+            <li>
+              <a href="#t10"><span class="num">10</span> Fetch</a>
+            </li>
+            <li>
+              <a href="#t11"><span class="num">11</span> Async / await</a>
+            </li>
+            <li>
+              <a href="#t12"><span class="num">12</span> Event loop</a>
+            </li>
+            <li>
+              <a href="#t14"><span class="num">14</span> APIs</a>
+            </li>
+          </ul>
+
+          <div class="nav-group-title">Browser Rendering</div>
+          <ul>
+            <li>
+              <a href="#t15"><span class="num">15</span> DOM</a>
+            </li>
+            <li>
+              <a href="#t16"><span class="num">16</span> CSSOM</a>
+            </li>
+            <li>
+              <a href="#t17"><span class="num">17</span> Reflow</a>
+            </li>
+            <li>
+              <a href="#t18"><span class="num">18</span> Render pipeline</a>
+            </li>
+          </ul>
+
+          <div class="nav-group-title">Discovery &amp; Metadata</div>
+          <ul>
+            <li>
+              <a href="#t19"><span class="num">19</span> SEO</a>
+            </li>
+            <li>
+              <a href="#t20"><span class="num">20</span> AEO</a>
+            </li>
+            <li>
+              <a href="#t21"><span class="num">21</span> GEO</a>
+            </li>
+            <li>
+              <a href="#t22"><span class="num">22</span> Sitemap</a>
+            </li>
+            <li>
+              <a href="#t23"><span class="num">23</span> robots.txt</a>
+            </li>
+            <li>
+              <a href="#t24"><span class="num">24</span> Open Graph</a>
+            </li>
+          </ul>
+        </div>
+
+          <main class="content">
+    <div class="intro">
+      <div class="tag">A working reference</div>
+      <h1>Everything from <code style="background:none;">let</code><br>to <code style="background:none;">og:image</code></h1>
+      <p>Twenty-four concepts every front-end developer runs into — from core JavaScript to how a browser paints a pixel to how a search engine finds your page. Each entry has a short explanation, runnable code, and a live example where it makes sense. Click "Run" on any demo.</p>
+    </div>
+
+    <!-- 01 VARIABLES -->
+    <section class="topic" id="t1">
+      <div class="topic-head"><span class="idx">01</span><h2>Variables</h2></div>
+      <p class="lede">Variables store values that can change. Modern JS gives you <code>let</code> for block-scoped, reassignable bindings, and the old <code>var</code> for function-scoped ones (mostly avoided today).</p>
+     
+      <pre>
+    <code class="hl">let score = 10;
+score = score + 5;   // reassignment is fine
+
+var oldStyle = "function scoped";
+{
+  let blockScoped = "only visible in here";
+}
+// blockScoped is not visible out here</code></pre>
+
+      <div class="demo">
+
+      </div>
+    </section>
+
+    <!-- 02 CONSTANTS -->
+    <section class="topic" id="t2">
+      <div class="topic-head"><span class="idx">02</span><h2>Constants</h2></div>
+      <p class="lede"><code>const</code> creates a binding that can't be reassigned. It does <em>not</em> make objects immutable — you can still mutate what a const points to.</p>
+      <pre><code class="hl">const TAX_RATE = 0.08;
+// TAX_RATE = 0.1;   // ❌ TypeError: Assignment to constant
+
+const user = { name: "Ada" };
+user.name = "Grace";   // ✅ allowed — the object itself is mutable
+console.log(user);      // { name: "Grace" }</code></pre>
+      <div class="demo">
+       
+      </div>
+    </section>
+
+    <!-- 03 LOOPS -->
+    <section class="topic" id="t3">
+      <div class="topic-head"><span class="idx">03</span><h2>Loops</h2></div>
+      <p class="lede">Loops repeat work. <code>for</code> and <code>while</code> are general purpose; <code>for...of</code> iterates values; <code>for...in</code> iterates object keys.</p>
+      <pre><code class="hl">const fruits = ["fig", "kiwi", "plum"];
+
+for (let i = 0; i < fruits.length; i++) {
+  console.log(i, fruits[i]);
+}
+
+for (const fruit of fruits) {
+  console.log(fruit);
+}
+
+const stock = { fig: 4, kiwi: 9 };
+for (const key in stock) {
+  console.log(key, stock[key]);
+}</code></pre>
+      <div class="demo">
+    </section>
+
+    <!-- 04 OBJECTS -->
+    <section class="topic" id="t4">
+      <div class="topic-head"><span class="idx">04</span><h2>Objects</h2></div>
+      <p class="lede">Objects group related data and behavior as key/value pairs. Access with dot notation or brackets; methods are just functions stored as values.</p>
+      <pre><code class="hl">const book = {
+  title: "Dune",
+  year: 1965,
+  describe() {
+    return `${this.title} (${this.year})`;
+  }
+};
+
+console.log(book.title);      // dot access
+console.log(book["year"]);    // bracket access
+console.log(book.describe()); // "Dune (1965)"</code></pre>
+      <div class="demo">
+      </div>
+    </section>
+
+    <!-- 05 JSON -->
+    <section class="topic" id="t5">
+      <div class="topic-head"><span class="idx">05</span><h2>JSON</h2></div>
+      <p class="lede">JSON (JavaScript Object Notation) is a text format for exchanging data. <code>JSON.stringify</code> turns a JS value into text; <code>JSON.parse</code> turns text back into a JS value.</p>
+      <pre><code class="hl">const data = { id: 1, name: "Ada", tags: ["math", "code"] };
+
+const text = JSON.stringify(data);
+console.log(text);
+// '{"id":1,"name":"Ada","tags":["math","code"]}'
+
+const back = JSON.parse(text);
+console.log(back.name); // "Ada"</code></pre>
+      <div class="demo">
+    
+      </div>
+    </section>
+
+    <!-- 07 ARRAYS -->
+    <section class="topic" id="t7">
+      <div class="topic-head"><span class="idx">07</span><h2>Arrays</h2></div>
+      <p class="lede">Arrays are ordered lists of values, indexed from 0. They can hold mixed types and grow or shrink dynamically.</p>
+      <pre><code class="hl">const colors = ["red", "green", "blue"];
+console.log(colors[0]);        // "red"
+console.log(colors.length);    // 3
+
+colors[3] = "purple";
+console.log(colors);           // ["red","green","blue","purple"]</code></pre>
+      <div class="demo">
+       
+      </div>
+    </section>
+
+    <!-- 08 ARRAY METHODS -->
+    <section class="topic" id="t8">
+      <div class="topic-head"><span class="idx">08</span><h2>Array methods</h2></div>
+      <p class="lede">Built-in methods cover most everyday array work — adding, removing, searching, and reshaping — without hand-written loops.</p>
+      <pre><code class="hl">const nums = [3, 1, 4, 1, 5];
+
+nums.push(9);         // add to end        -> [3,1,4,1,5,9]
+nums.pop();           // remove from end   -> [3,1,4,1,5]
+nums.unshift(0);      // add to start      -> [0,3,1,4,1,5]
+nums.shift();         // remove from start -> [3,1,4,1,5]
+nums.slice(1, 3);     // copy a range      -> [1,4]
+nums.splice(1, 2);    // remove in place   -> [3,1,5]
+nums.includes(4);     // search            -> true
+nums.sort((a,b)=>a-b);// sort ascending</code></pre>
+      <div class="demo">
+       
+      </div>
+    </section>
+
+    <!-- 09 MAP AND FILTER -->
+    <section class="topic" id="t9">
+      <div class="topic-head"><span class="idx">09</span><h2>map and filter</h2></div>
+      <p class="lede"><code>map</code> transforms every item into something new. <code>filter</code> keeps only the items that pass a test. Both return a brand-new array.</p>
+      <pre><code class="hl">const prices = [10, 25, 40, 5];
+
+const withTax = prices.map(p => p * 1.08);
+// [10.8, 27, 43.2, 5.4]
+
+const affordable = prices.filter(p => p < 30);
+// [10, 25, 5]
+
+const both = prices.filter(p => p < 30).map(p => p * 1.08);
+// [10.8, 27, 5.4]</code></pre>
+      <div class="demo">
+       
+      </div>
+    </section>
+
+    <!-- 13 HOISTING (kept near fundamentals) -->
+    <section class="topic" id="t13">
+      <div class="topic-head"><span class="idx">13</span><h2>Hoisting</h2></div>
+      <p class="lede">Before code runs, JS "hoists" declarations to the top of their scope. <code>var</code> is hoisted and initialized as <code>undefined</code>; <code>let</code>/<code>const</code> are hoisted but stay in a "temporal dead zone" until their line runs. Function declarations are hoisted whole.</p>
+      <pre><code class="hl">console.log(a); // undefined (hoisted, not yet assigned)
+var a = 1;
+
+console.log(sayHi()); // works — function is hoisted
+function sayHi() { return "hi"; }
+
+console.log(b); // ❌ ReferenceError: Cannot access 'b' before initialization
+let b = 2;</code></pre>
+      <div class="demo">
+      
+      </div>
+    </section>
+
+    <!-- 10 FETCH -->
+    <section class="topic" id="t10">
+      <div class="topic-head"><span class="idx">10</span><h2>Fetch</h2></div>
+      <p class="lede">The <code>fetch()</code> API makes HTTP requests from the browser. It returns a Promise that resolves to a Response object, which you then read (usually as JSON).</p>
+      <pre><code class="hl">fetch("https://jsonplaceholder.typicode.com/todos/1")
+  .then(response => response.json())
+  .then(data => console.log(data))
+  .catch(error => console.error("Request failed:", error));</code></pre>
+      <div class="demo">
+
+      </div>
+    </section>
+
+    <!-- 11 ASYNC AWAIT -->
+    <section class="topic" id="t11">
+      <div class="topic-head"><span class="idx">11</span><h2>Async / await</h2></div>
+      <p class="lede"><code>async</code>/<code>await</code> is syntax sugar over Promises — it lets asynchronous code read top-to-bottom like synchronous code, with normal <code>try/catch</code> for errors.</p>
+      <pre><code class="hl">async function getTodo() {
+  try {
+    const res = await fetch("https://jsonplaceholder.typicode.com/todos/2");
+    const todo = await res.json();
+    console.log(todo);
+  } catch (err) {
+    console.error("Something went wrong:", err);
+  }
+}
+
+getTodo();</code></pre>
+      <div class="demo">
+       
+      </div>
+    </section>
+
+    <!-- 12 EVENT LOOP -->
+    <section class="topic" id="t12">
+      <div class="topic-head"><span class="idx">12</span><h2>Event loop</h2></div>
+      <p class="lede">JS runs on a single thread. The <strong>call stack</strong> executes synchronous code first. Then <strong>microtasks</strong> (Promises) run, and only after those are drained does the loop reach <strong>macrotasks</strong> (setTimeout, events). This is why the order of logs often surprises people.</p>
+      <pre><code class="hl">console.log("1: sync");
+
+setTimeout(() => console.log("2: macrotask (setTimeout)"), 0);
+
+Promise.resolve().then(() => console.log("3: microtask (Promise)"));
+
+console.log("4: sync");
+
+// Actual order: 1, 4, 3, 2</code></pre>
+      <div class="demo">
+        
+      </div>
+    </section>
+
+    <!-- 14 API -->
+    <section class="topic" id="t14">
+      <div class="topic-head"><span class="idx">14</span><h2>APIs</h2></div>
+      <p class="lede">An API (Application Programming Interface) is a contract that lets two programs talk. On the web this usually means a REST or GraphQL server that returns JSON over HTTP, addressed by a URL and an HTTP method.</p>
+      <pre><code class="hl">// GET — read a resource
+fetch("https://api.example.com/users/7")
+
+// POST — create a resource
+fetch("https://api.example.com/users", {
+  method: "POST",
+  headers: { "Content-Type": "application/json" },
+  body: JSON.stringify({ name: "Ada Lovelace" })
+});
+
+// PUT/PATCH — update, DELETE — remove
+fetch("https://api.example.com/users/7", { method: "DELETE" });</code></pre>
+      <table>
+        <tr><th>Method</th><th>Purpose</th></tr>
+        <tr><td>GET</td><td>Retrieve data, no side effects</td></tr>
+        <tr><td>POST</td><td>Create a new resource</td></tr>
+        <tr><td>PUT / PATCH</td><td>Replace or partially update a resource</td></tr>
+        <tr><td>DELETE</td><td>Remove a resource</td></tr>
+      </table>
+    </section>
+
+    <!-- 15 DOM -->
+    <section class="topic" id="t15">
+      <div class="topic-head"><span class="idx">15</span><h2>DOM</h2></div>
+      <p class="lede">The Document Object Model is the browser's live, in-memory tree representation of your HTML. JavaScript reads and changes the page by manipulating this tree.</p>
+      <pre><code class="hl">const el = document.querySelector("#greeting");
+el.textContent = "Hello, DOM!";
+el.style.color = "#6fe0c0";
+el.classList.add("highlight");</code></pre>
+      <div class="demo">
+       
+      </div>
+    </section>
+
+    <!-- 16 CSSOM -->
+    <section class="topic" id="t16">
+      <div class="topic-head"><span class="idx">16</span><h2>CSSOM</h2></div>
+      <p class="lede">The CSS Object Model is the browser's tree representation of every style rule — parsed the same way the DOM parses HTML. The browser combines DOM + CSSOM to know exactly how to render each element.</p>
+      <pre><code class="hl">const el = document.querySelector("#swatch");
+const styles = getComputedStyle(el);
+console.log(styles.backgroundColor); // final, computed color</code></pre>
+      <div class="demo">
+       
+      </div>
+    </section>
+
+    <!-- 17 REFLOW -->
+    <section class="topic" id="t17">
+      <div class="topic-head"><span class="idx">17</span><h2>Reflow</h2></div>
+      <p class="lede">Reflow (a.k.a. layout) is the browser recalculating the position and size of elements — triggered by things like changing width, adding content, or reading layout properties such as <code>offsetHeight</code>. Reflows are expensive; doing many in a tight loop ("layout thrashing") slows a page down.</p>
+      <pre><code class="hl">// ❌ Layout thrashing: read, write, read, write — forces reflow each time
+boxes.forEach(box => {
+  const h = box.offsetHeight;      // read (forces layout)
+  box.style.height = h + 10 + "px"; // write
+});
+
+// ✅ Batch reads, then batch writes
+const heights = boxes.map(box => box.offsetHeight); // all reads first
+boxes.forEach((box, i) => box.style.height = heights[i] + 10 + "px"); <br>// then writes</code></pre>
+      <div class="demo">
+        <div class="demo-label">Live demo — grow a box (triggers real reflow)</div>
+       
+      </div>
+    </section>
+
+    <!-- 18 HOW BROWSER RENDERS -->
+    <section class="topic" id="t18">
+      <div class="topic-head"><span class="idx">18</span><h2>How a browser renders a page</h2></div>
+      <p class="lede">Loading a page is a pipeline. Each stage feeds the next, and changes later in the pipeline (like animating <code>opacity</code>) are far cheaper than changes earlier (like animating <code>width</code>).</p>
+      <div class="pipeline">
+        <div class="stage">HTML → DOM</div><span class="arrow">→</span>
+        <div class="stage">CSS → CSSOM</div><span class="arrow">→</span>
+        <div class="stage">DOM + CSSOM → Render Tree</div><span class="arrow">→</span>
+        <div class="stage">Layout (reflow)</div><span class="arrow">→</span>
+        <div class="stage">Paint</div><span class="arrow">→</span>
+        <div class="stage">Composite</div>
+      </div>
+      <div class="note">Rule of thumb: animating <code>transform</code> and <code>opacity</code> only touches Composite — no layout or paint — which is why they're the smoothest properties to animate.</div>
+    </section>
+
+    <!-- 19 SEO -->
+    <section class="topic" id="t19">
+      <div class="topic-head"><span class="idx">19</span><h2>SEO — Search Engine Optimization</h2></div>
+      <p class="lede">SEO is structuring a page so traditional search engines (Google, Bing) can crawl, understand, and rank it well — clean HTML, accurate metadata, fast loading, and genuinely useful content.</p>
+      <pre><code class="hl">&lt;head&gt;
+  &lt;title&gt;Handmade Ceramic Mugs | Kiln & Co.&lt;/title&gt;
+  &lt;meta name="description" content="Wheel-thrown ceramic mugs,
+    fired and glazed by hand in small batches." /&gt;
+  &lt;link rel="canonical" href="https://kilnandco.com/mugs" /&gt;
+  &lt;meta name="robots" content="index, follow" /&gt;
+&lt;/head&gt;
+
+&lt;h1&gt;Handmade Ceramic Mugs&lt;/h1&gt;
+&lt;img src="mug.jpg" alt="Speckled stoneware mug with a natural glaze" /&gt;</code></pre>
+    </section>
+
+    <!-- 20 AEO -->
+    <section class="topic" id="t20">
+      <div class="topic-head"><span class="idx">20</span><h2>AEO — Answer Engine Optimization</h2></div>
+      <p class="lede">AEO structures content so voice assistants and "answer boxes" (featured snippets) can lift out a direct answer — short, direct Q&amp;A phrasing plus structured data like FAQ schema.</p>
+      <pre><code class="hl">&lt;script type="application/ld+json"&gt;
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [{
+    "@type": "Question",
+    "name": "How long do ceramic mugs take to fire?",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A typical firing cycle takes 10 to 12 hours."
+    }
+  }]
+}
+&lt;/script&gt;</code></pre>
+    </section>
+
+    <!-- 21 GEO -->
+    <section class="topic" id="t21">
+      <div class="topic-head"><span class="idx">21</span><h2>GEO — Generative Engine Optimization</h2></div>
+      <p class="lede">GEO is the newest layer: writing and structuring content so AI systems (chat assistants, AI search summaries) can accurately parse, quote, and cite it — clear headings, self-contained factual statements, and explicit sourcing.</p>
+      <pre><code class="hl">&lt;article&gt;
+  &lt;h2&gt;What temperature does stoneware fire at?&lt;/h2&gt;
+  &lt;p&gt;
+    Stoneware clay is typically fired between 1200°C and 1300°C
+    (cone 6 to cone 10), producing a dense, non-porous body.
+  &lt;/p&gt;
+&lt;/article&gt;</code></pre>
+      <div class="note">A short, self-contained answer directly under a matching heading is the single highest-leverage GEO move — it's exactly the shape a generative model likes to extract and cite.</div>
+    </section>
+
+    <!-- 22 SITEMAP -->
+    <section class="topic" id="t22">
+      <div class="topic-head"><span class="idx">22</span><h2>Sitemap</h2></div>
+      <p class="lede">A sitemap.xml lists every important URL on a site so search engines can discover pages efficiently, especially ones with few internal links.</p>
+      <pre><code class="hl">&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"&gt;
+  &lt;url&gt;
+    &lt;loc&gt;https://kilnandco.com/&lt;/loc&gt;
+    &lt;lastmod&gt;2026-06-01&lt;/lastmod&gt;
+    &lt;priority&gt;1.0&lt;/priority&gt;
+  &lt;/url&gt;
+  &lt;url&gt;
+    &lt;loc&gt;https://kilnandco.com/mugs&lt;/loc&gt;
+    &lt;lastmod&gt;2026-05-20&lt;/lastmod&gt;
+    &lt;priority&gt;0.8&lt;/priority&gt;
+  &lt;/url&gt;
+&lt;/urlset&gt;</code></pre>
+    </section>
+
+    <!-- 23 ROBOTS.TXT -->
+    <section class="topic" id="t23">
+      <div class="topic-head"><span class="idx">23</span><h2>robots.txt</h2></div>
+      <p class="lede">A plain-text file at the site root that tells well-behaved crawlers which paths they may or may not fetch, and where the sitemap lives.</p>
+      <pre><code class="hl">User-agent: *
+Disallow: /admin/
+Disallow: /cart/
+Allow: /
+
+Sitemap: https://kilnandco.com/sitemap.xml</code></pre>
+      <div class="note">robots.txt is a request, not a lock — it relies on crawlers choosing to respect it, so it should never be the only protection for anything sensitive.</div>
+    </section>
+
+    <!-- 24 OPENGRAPH -->
+    <section class="topic" id="t24">
+      <div class="topic-head"><span class="idx">24</span><h2>Open Graph</h2></div>
+      <p class="lede">Open Graph meta tags control how a page appears when shared on social platforms and chat apps — the preview image, title, and description in the link card.</p>
+      <pre><code class="hl">&lt;meta property="og:title" content="Handmade Ceramic Mugs" /&gt;
+&lt;meta property="og:description" content="Wheel-thrown mugs,
+  fired and glazed by hand in small batches." /&gt;
+&lt;meta property="og:image" content="https://kilnandco.com/mug-hero.jpg" /&gt;
+&lt;meta property="og:url" content="https://kilnandco.com/mugs" /&gt;
+&lt;meta property="og:type" content="website" /&gt;</code></pre>
+      <div class="demo">
+        <div class="demo-label">How the card renders</div>
+        <div class="og-card">
+          <div class="og-img"></div>
+          <div class="og-body">
+            <div class="og-domain">kilnandco.com</div>
+            <div class="og-title">Handmade Ceramic Mugs</div>
+            <div class="og-desc">Wheel-thrown mugs, fired and glazed by hand in small batches.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+  </main>
+      </div>
+    </section>
+    <section class="footer">
+    <div class="logoo"><img src="/download (2).png" width="400px" alt="">
+
+     </div>
+ <p class="tagline">Learn fast. Forget less. Actually enjoy it.</p>
+    </section>
+   <script src="/script.js"></script>
+</body>
+</html>
